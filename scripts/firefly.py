@@ -215,8 +215,7 @@ def build_svg(total, weeks, theme):
     @keyframes bob{{from{{transform:translateY(-1.2px)}}to{{transform:translateY(1.2px)}}}}
     @keyframes flap{{from{{transform:scaleY(1)}}to{{transform:scaleY(.35)}}}}
     @keyframes lamp{{from{{opacity:.75}}to{{opacity:1}}}}
-    @keyframes halo{{from{{opacity:.55;transform:scale(.85)}}to{{opacity:1;transform:scale(1.1)}}}}
-    @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.fly{{display:none}}}}"""
+    @keyframes halo{{from{{opacity:.55;transform:scale(.85)}}to{{opacity:1;transform:scale(1.1)}}}}"""
     )
 
     # rota do vagalume
